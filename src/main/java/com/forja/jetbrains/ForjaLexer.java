@@ -93,7 +93,7 @@ public final class ForjaLexer extends LexerBase {
             tokenType = ForjaTokenTypes.COMMENT;
             return;
         }
-        if (c == '"' || c == ''') {
+        if (c == '"' || c == '\'') {
             int i = offset + 1;
             while (i < endOffset) {
                 if (buffer.charAt(i) == '\\' && i + 1 < endOffset) {

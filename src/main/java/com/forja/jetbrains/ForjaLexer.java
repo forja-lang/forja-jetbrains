@@ -203,10 +203,6 @@ public final class ForjaLexer extends LexerBase {
                 return 0;
             }
 
-            @Override
-            public boolean getLeftBias() {
-                return false;
-            }
         };
     }
 

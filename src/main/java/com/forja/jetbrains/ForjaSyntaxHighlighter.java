@@ -40,6 +40,11 @@ public final class ForjaSyntaxHighlighter extends SyntaxHighlighterBase {
     }
 
     @Override
+    public @NotNull com.intellij.lexer.Lexer getHighlightingLexer() {
+        return new ForjaLexer();
+    }
+
+    @Override
     public @NotNull TextAttributesKey[] getTokenHighlights(IElementType tokenType) {
         TextAttributesKey key = KEYS.get(tokenType);
         if (key == null) return TextAttributesKey.EMPTY_ARRAY;

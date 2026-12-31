@@ -1,7 +1,7 @@
 package com.forja.jetbrains;
 
 import com.intellij.psi.tree.IElementType;
-import com.intellij.psi.tree.TokenType;
+import com.intellij.psi.TokenType;
 
 public final class ForjaTokenTypes {
     private ForjaTokenTypes() {}

@@ -1,6 +1,8 @@
 package com.forja.jetbrains;
 
 import com.intellij.lexer.LexerBase;
+import com.intellij.lexer.LexerPosition;
+import com.intellij.lexer.LexerPositionImpl;
 import com.intellij.psi.TokenType;
 import com.intellij.psi.tree.IElementType;
 import java.util.Set;
@@ -190,7 +192,13 @@ public final class ForjaLexer extends LexerBase {
     }
 
     @Override
-    public void restore(@NotNull IElementType state) {
+    public @NotNull LexerPosition getCurrentPosition() {
+        return new LexerPositionImpl(tokenStart, 0);
+    }
+
+    @Override
+    public void restore(@NotNull LexerPosition position) {
+        locateToken(position.getOffset());
     }
 
     @Override

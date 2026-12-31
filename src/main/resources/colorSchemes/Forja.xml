@@ -1,0 +1,62 @@
+<scheme name="Forja" version="142" parent_scheme="Darcula">
+  <colors>
+    <option name="CARET_COLOR" value="ff8c69"/>
+    <option name="SELECTION_BACKGROUND" value="3a2528"/>
+    <option name="CONSOLE_BG_COLOR" value="080607"/>
+    <option name="CONSOLE_FG_COLOR" value="f5ede8"/>
+  </colors>
+  <attributes>
+    <option name="FORJA_KEYWORD">
+      <value>
+        <option name="FOREGROUND" value="ff8c69"/>
+        <option name="FONT_TYPE" value="1"/>
+      </value>
+    </option>
+    <option name="FORJA_TYPE">
+      <value>
+        <option name="FOREGROUND" value="82b1ff"/>
+      </value>
+    </option>
+    <option name="FORJA_FUNCTION">
+      <value>
+        <option name="FOREGROUND" value="ffd666"/>
+      </value>
+    </option>
+    <option name="FORJA_BUILTIN">
+      <value>
+        <option name="FOREGROUND" value="ffd666"/>
+      </value>
+    </option>
+    <option name="FORJA_STRING">
+      <value>
+        <option name="FOREGROUND" value="a3e68f"/>
+      </value>
+    </option>
+    <option name="FORJA_NUMBER">
+      <value>
+        <option name="FOREGROUND" value="ffb74d"/>
+      </value>
+    </option>
+    <option name="FORJA_COMMENT">
+      <value>
+        <option name="FOREGROUND" value="8e807a"/>
+        <option name="FONT_TYPE" value="2"/>
+      </value>
+    </option>
+    <option name="FORJA_OPERATOR">
+      <value>
+        <option name="FOREGROUND" value="b0a09a"/>
+      </value>
+    </option>
+    <option name="FORJA_PUNCTUATION">
+      <value>
+        <option name="FOREGROUND" value="b0a09a"/>
+      </value>
+    </option>
+    <option name="FORJA_IDENTIFIER">
+      <value>
+        <option name="FOREGROUND" value="f5ede8"/>
+      </value>
+    </option>
+  </attributes>
+</scheme>

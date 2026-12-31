@@ -1,0 +1,53 @@
+<idea-plugin>
+  <id>com.forja.jetbrains</id>
+  <name>Forja</name>
+  <vendor>Forja</vendor>
+  <description><![CDATA[
+    Soporte para el lenguaje Forja (fa): resaltado de sintaxis con la paleta de la app y acciones para ejecutar, compilar, AOT y transmitir.
+  ]]></description>
+  <depends>com.intellij.modules.platform</depends>
+
+  <extensions defaultExtensionNs="com.intellij">
+    <fileType name="Forja"
+              language="Forja"
+              implementationClass="com.forja.jetbrains.ForjaFileType"
+              extensions="fa"/>
+    <lang.parserDefinition language="Forja"
+                           implementationClass="com.forja.jetbrains.ForjaParserDefinition"/>
+    <lang.syntaxHighlighterFactory language="Forja"
+                                   implementationClass="com.forja.jetbrains.ForjaSyntaxHighlighterFactory"/>
+    <additionalTextAttributes scheme="Default" file="colorSchemes/Forja.xml"/>
+    <additionalTextAttributes scheme="Darcula" file="colorSchemes/Forja.xml"/>
+  </extensions>
+
+  <actions>
+    <action id="Forja.Run"
+            class="com.forja.jetbrains.ForjaRunAction"
+            text="Forja: ejecutar"
+            description="Ejecuta el archivo .fa con forja ejecutar">
+      <add-to-group group-id="ToolsMenu" anchor="last"/>
+      <keyboard-shortcut keymap="$default" first-keystroke="ctrl alt R"/>
+    </action>
+    <action id="Forja.Compile"
+            class="com.forja.jetbrains.ForjaCompileAction"
+            text="Forja: compilar"
+            description="Compila el archivo .fa con forja compilar">
+      <add-to-group group-id="ToolsMenu" anchor="last"/>
+      <keyboard-shortcut keymap="$default" first-keystroke="ctrl alt B"/>
+    </action>
+    <action id="Forja.Aot"
+            class="com.forja.jetbrains.ForjaAotAction"
+            text="Forja: aot"
+            description="Genera un ejecutable nativo con forja aot">
+      <add-to-group group-id="ToolsMenu" anchor="last"/>
+      <keyboard-shortcut keymap="$default" first-keystroke="ctrl alt A"/>
+    </action>
+    <action id="Forja.Transmit"
+            class="com.forja.jetbrains.ForjaTransmitAction"
+            text="Forja: transmitir"
+            description="Envía un parche de hot reload con forja transmitir">
+      <add-to-group group-id="ToolsMenu" anchor="last"/>
+      <keyboard-shortcut keymap="$default" first-keystroke="ctrl alt H"/>
+    </action>
+  </actions>
+</idea-plugin>

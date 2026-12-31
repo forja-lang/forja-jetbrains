@@ -4,7 +4,7 @@ plugins {
 }
 
 group = "com.forja"
-version = "0.1.0"
+version = file("VERSION").readText().trim()
 
 repositories {
     mavenCentral()

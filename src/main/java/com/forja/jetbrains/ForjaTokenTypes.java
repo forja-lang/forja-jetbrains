@@ -6,14 +6,14 @@ import com.intellij.psi.TokenType;
 public final class ForjaTokenTypes {
     private ForjaTokenTypes() {}
 
-    public static final IElementType KEYWORD = new TokenType("FORJA_KEYWORD");
-    public static final IElementType TYPE = new TokenType("FORJA_TYPE");
-    public static final IElementType FUNCTION = new TokenType("FORJA_FUNCTION");
-    public static final IElementType BUILTIN = new TokenType("FORJA_BUILTIN");
-    public static final IElementType STRING = new TokenType("FORJA_STRING");
-    public static final IElementType NUMBER = new TokenType("FORJA_NUMBER");
-    public static final IElementType COMMENT = new TokenType("FORJA_COMMENT");
-    public static final IElementType OPERATOR = new TokenType("FORJA_OPERATOR");
-    public static final IElementType PUNCTUATION = new TokenType("FORJA_PUNCTUATION");
-    public static final IElementType IDENTIFIER = new TokenType("FORJA_IDENTIFIER");
+    public static final IElementType KEYWORD = new IElementType("FORJA_KEYWORD", ForjaLanguage.INSTANCE);
+    public static final IElementType TYPE = new IElementType("FORJA_TYPE", ForjaLanguage.INSTANCE);
+    public static final IElementType FUNCTION = new IElementType("FORJA_FUNCTION", ForjaLanguage.INSTANCE);
+    public static final IElementType BUILTIN = new IElementType("FORJA_BUILTIN", ForjaLanguage.INSTANCE);
+    public static final IElementType STRING = new IElementType("FORJA_STRING", ForjaLanguage.INSTANCE);
+    public static final IElementType NUMBER = new IElementType("FORJA_NUMBER", ForjaLanguage.INSTANCE);
+    public static final IElementType COMMENT = new IElementType("FORJA_COMMENT", ForjaLanguage.INSTANCE);
+    public static final IElementType OPERATOR = new IElementType("FORJA_OPERATOR", ForjaLanguage.INSTANCE);
+    public static final IElementType PUNCTUATION = new IElementType("FORJA_PUNCTUATION", ForjaLanguage.INSTANCE);
+    public static final IElementType IDENTIFIER = new IElementType("FORJA_IDENTIFIER", ForjaLanguage.INSTANCE);
 }
